@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nurse Portfolio | [Your Mom's Name]</title>
+  <link rel="stylesheet" href="india.css" />
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">Nurse <span>Portfolio</span></h1>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="hero">
+      <h2>Hello, I'm <span id="name">[Your Mom's Name]</span></h2>
+      <p>A compassionate Registered Nurse dedicated to patient care and health education.</p>
+      <button id="contactBtn">Get in Touch</button>
+    </div>
+  </header>
+
+  <section id="about" class="section">
+    <h2>About Me</h2>
+    <div class="about-container">
+      <img src="nurse-photo.jpg" alt="Nurse Photo" class="profile-pic" />
+      <p>
+        I am a registered nurse with over 10 years of experience in providing exceptional patient care.
+        My mission is to make a positive difference in people’s lives through compassion, skill, and dedication.
+        I specialize in [e.g., emergency care, pediatrics, or elder care].
+      </p>
+    </div>
+  </section>
+
+  <section id="skills" class="section">
+    <h2>Skills</h2>
+    <ul class="skills-list">
+      <li>Patient Care & Monitoring</li>
+      <li>Medication Administration</li>
+      <li>Wound Dressing</li>
+      <li>Emergency Response</li>
+      <li>Health Education</li>
+      <li>Team Collaboration</li>
+    </ul>
+  </section>
+
+  <section id="experience" class="section">
+    <h2>Experience</h2>
+    <div class="timeline">
+      <div class="job">
+        <h3>Senior Registered Nurse – City Hospital</h3>
+        <span>2018 – Present</span>
+        <p>Lead a team of 8 nurses in providing quality patient care and health education programs.</p>
+      </div>
+      <div class="job">
+        <h3>Registered Nurse – Sunrise Clinic</h3>
+        <span>2013 – 2018</span>
+        <p>Delivered compassionate care to patients and assisted in emergency and outpatient services.</p>
+      </div>
+    </div>
+  </section>
+<section id="contact" class="section">
+  <h2>Contact</h2>
+  <form id="contactForm">
+    <input type="text" id="nameInput" placeholder="Your Name" required />
+    <input type="email" id="emailInput" placeholder="Your Email" required />
+    <textarea id="messageInput" placeholder="Your Message" required></textarea>
+    
+    <div class="contact-buttons">
+      <button type="button" id="whatsappBtn" class="whatsapp">Send via WhatsApp 💬</button>
+      <button type="button" id="smsBtn" class="sms">Send via SMS 📱</button>
+      <button type="button" id="emailBtn" class="email">Send via Email ✉️</button>
+    </div>
+  </form>
+
+  <p class="contact-info">
+    Or email me directly at <<a href="mailto:siremmy7111@yahoo.com">Link text</a>
+  </p>
+</section>
+  <!-- Popup Message -->
+<div id="popup" class="popup">✅ Message ready to send!</div>
+   <script src="india.js"></script>
+ <footer>
+    <p>© 2025 [Your Mom's Name] | All Rights Reserved</p>
+  </footer>
+</body>
+</html>
